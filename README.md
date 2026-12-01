@@ -1,34 +1,91 @@
-<!-- Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Hey%20there,%20I'm%20Simon%20👋&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-</p>
-
-<!-- Typing animation -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=0072FF&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer+%7C+7%2B+Years+Experience;Building+Scalable+Web+%26+AI-Driven+Apps;Turning+Ideas+into+Production-Ready+Solutions" alt="Typing SVG" />
-  </a>
-</p>
+# 👩‍💻 Simon — Full Stack Engineer (7+ Years)
 
 ---
 
-### 🌟 Introduction  
-I’m **Simon Kade**, a passionate **Full Stack Engineer** with over 7 years of experience.  
-I love building scalable, modern applications with clean architecture.  
-My expertise spans **frontend, backend, and AI-powered features**.  
-Always exploring new technologies to deliver impactful solutions.  
+## 🚀 About Me
+
+I'm **Simon**, a **Full Stack Engineer** with over **7 years of experience** building scalable web applications, APIs, and internal tools.
+
+I work across **MERN**, **Ruby on Rails**, and **Python** ecosystems — including **Django**, **FastAPI**, and **Flask** — with a focus on clean architecture, maintainable code, and reliable delivery.
+
+I'm also experienced in **AI/ML**, **data pipelines**, and **model evaluation** — from **NLP** prototypes to production workflows on **AWS** and **GCP**.
+
+I'm passionate about **problem-solving**, **performance**, and shipping products that are both **elegant and production-ready**.
 
 ---
 
-### 🛠 Tech Arsenal  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,python,fastapi,django,html,css,tailwind,nodejs,express,postgres,mysql,mongodb,docker,git,github,aws,gcp" />
-</p>
+## 🧠 Technical Expertise
 
+### 🖥️ Frontend
+
+- React.js, Next.js, Redux, TypeScript, Tailwind CSS, Chakra UI
+
+### ⚙️ Backend
+
+- Ruby on Rails, Node.js (Express.js, Nest.js)
+- Python (Django, FastAPI, Flask)
+
+### 🤖 AI / ML & Data
+
+- **Python Machine Learning**, **NLP**, model training & deployment
+- **Model evaluation**, experiment tracking, and performance benchmarking
+- **Pandas** & **NumPy** — data wrangling, optimization, and statistical analysis
+- **Big Data** pipelines, feature engineering, and batch processing
+- **A/B testing** — experiment design, metrics, and statistical validation
+
+### 🗄️ Databases
+
+- PostgreSQL, MongoDB, MySQL, Redis
+
+### ☁️ Cloud & DevOps
+
+- **AWS** — EC2, S3, Lambda
+- **GCP** — compute, storage, and ML-adjacent workloads
+- Docker, CI/CD, Nginx, GitHub Actions
+
+### 🧩 Other Tools
+
+- GraphQL, REST APIs, WebSockets, Celery, Selenium
 
 ---
 
-<!-- Footer Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=120&section=footer"/>
-</p>
+## 💡 Highlights
+
+- ✅ Built and shipped production MERN, Rails, and Django applications end to end.
+- ✅ Improved API response times by up to 40% through query tuning and caching.
+- ✅ Led agile delivery and mentored developers across JS and Python stacks.
+- ✅ Built **Python ML** workflows with **Pandas**, **NumPy**, and **statistical analysis** for data-driven product decisions.
+- ✅ Deployed and evaluated models with **S3**-backed artifact storage and structured **model evaluation** pipelines.
+- ✅ Ran **A/B tests** and analyzed results to guide feature rollouts and UX improvements.
+- ✅ Applied **NLP** techniques and AI integrations (OpenAI APIs, LangChain, TensorFlow basics).
+
+---
+
+## 🧩 Core Philosophy
+
+> “Great software balances clarity, speed, and long-term maintainability.”
+
+---
+
+**React** · **Ruby on Rails** · **Python** · **Django** · **FastAPI** · **Machine Learning** · **NLP** · **Pandas** · **NumPy** · **Big Data** · **A/B Testing** · **Statistical Analysis** · **AWS** · **EC2** · **S3** · **GCP** · **PostgreSQL** · **MongoDB** · **Docker**
+
+---
+
+## 🌱 Currently Exploring
+
+- **Python ML** pipelines — model evaluation, optimization, and reproducible experiments
+- **Big Data** processing and scalable analytics on **AWS** & **GCP**
+- **NLP** applications and AI-powered developer workflows
+- **A/B testing** frameworks for product and model performance validation
+- Event-driven systems and async processing with **Celery** + **Redis**
+
+---
+
+## 📫 Contact
+
+> Open to full-time and freelance opportunities in full-stack, backend, or ML engineering.  
+> **Email:** simonkd.codes@gmail.com
+
+---
+
+⭐ *"Build. Ship. Iterate."*
